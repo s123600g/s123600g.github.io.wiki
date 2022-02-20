@@ -4,7 +4,9 @@
 * [https://rubyinstaller.org/downloads/](https://rubyinstaller.org/downloads/)
 * 3.1.1版為例，選擇with Devkit版本。
 
-### 2. 執行rubyinstaller-devkit-3.1.1-1-x64.exe安裝 
+### 2. 執行rubyinstaller安裝
+* 3.1.1版為例 --> rubyinstaller-devkit-3.1.1-1-x64.exe。
+
 ![圖片](https://user-images.githubusercontent.com/16041151/154828275-11fd732f-980b-414a-82c3-dbe7dc373b75.png)
 ![圖片](https://user-images.githubusercontent.com/16041151/154828281-87576c78-d6d9-42ac-87cd-5febdeeadff9.png)
 ![圖片](https://user-images.githubusercontent.com/16041151/154828284-374e379d-3cf5-45dc-a04f-26ebdc1ce781.png)
